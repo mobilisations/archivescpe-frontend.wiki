@@ -20,7 +20,7 @@ The recommanded approach seems to save all these packages into the project (--sa
 - lodash
 - restangular
 
-To be able to run "npm install" on windows 10:
+### To be able to run "npm install" on windows 10:
 - Download and install BuildTools_Full.exe: https://www.microsoft.com/en-us/download/details.aspx?id=40760
 - `npm config set msvs_version 2013 --global`
 - SET VCTargetsPath=C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V120
