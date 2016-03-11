@@ -1,5 +1,5 @@
 ## Synopsis
-Archvivescpe-frontend use classic javascript components arround angularJS.
+Archvivescpe-frontend uses classic javascript components arround angularJS.
 
 
 ###  you will need to install:
