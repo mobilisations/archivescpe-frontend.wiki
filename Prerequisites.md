@@ -10,6 +10,12 @@ Archvivescpe-frontend uses classic javascript components arround angularJS.
   - and then `webdriver-manager update`
 - karma: `npm install -g karma` (javascript unit testing)
 - nvm: `npm install -g nvm` (node version manager)
+- selenium: 
+    - npm install selenium
+    - npm install selenium-webdriver
+    - npm install selenium-standalone@latest -g
+    - npm install -g selenium-server
+ 
 
 The recommanded approach seems to save all these packages into the project (--save-dev). I missed this part and read it after having installed all these package. Don't hesitate to do this and to propose it as a pull request.
 
@@ -45,4 +51,3 @@ On my Windows 10 machine, these currently are both 4.6.00079. The installer does
 Don't forget to apply this trick on all keys and all subkeys of Client and Full keys.
 
 However, I did not have permission to change those values, so it was a bit tricky. I right-clicked on the Client key, chose Permissions, and clicked Advanced. Then I changed the owner to my user account instead of TrustedInstaller. This allowed me to add permissions for Full Control for myself so I could modify the Version value. I repeated the same process on the Full key. After the installer completed successfully, I put the original version values back in (4.6.00079), deleted the permissions I added for myself, and restored the owner to TrustedInstaller (to do that, type NT SERVICE\TrustedInstaller as the username).
-
